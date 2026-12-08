@@ -1,0 +1,17 @@
+Q3 Quarterly Business Review — Project Aurora
+
+Project Aurora is a warehouse automation programme for the Rotterdam distribution centre. The programme launched in January with a budget of 2.4 million euros and a twelve month delivery window. Aurora replaces manual forklift routes with autonomous mobile robots across three warehouse zones.
+
+The marketing budget for the Aurora launch is 180000 euros, split between trade shows and digital campaigns. The engineering budget is 1.1 million euros, covering robot procurement and integration. A contingency reserve of 300000 euros is held by the steering board for supply delays.
+
+Delivery milestones matter more than spend. Zone One reached operational status in March, two weeks ahead of schedule. Zone Two completed acceptance testing in June with an error rate below one percent. Zone Three depends on the conveyor upgrade, which slipped by six weeks due to a supplier shortage.
+
+Hiring is the main risk. The programme needs fourteen robotics engineers and currently employs nine. Contractors cost forty percent more than permanent staff. The board approved a retention bonus of eight thousand euros per engineer to reduce attrition.
+
+Customer impact has been strong. Picking accuracy improved from 96.1 percent to 99.4 percent after the robot rollout. Average order cycle time fell from nine hours to four hours. Retail partners reported fewer damaged goods and faster restocking in every region.
+
+Energy costs dropped by eighteen percent because the robots charge during off peak windows. Maintenance contracts were renegotiated in August, saving 65000 euros per year. The sustainability report credits Aurora with a 210 tonne reduction in annual carbon emissions.
+
+The steering board meets every month and reviews burn rate against earned value. Earned value is nine percent ahead of planned value at the end of Q3. Forecast final cost is 2.31 million euros, inside the approved budget. The board therefore recommends releasing a further 120000 euros for spare parts inventory.
+
+Next quarter the programme launches the returns automation pilot. The pilot budget is 90000 euros and runs for eight weeks in Zone One. Success criteria are a returns cycle under six hours and an accuracy rate above 99 percent. If the pilot misses its targets, the board will pause expansion until January.

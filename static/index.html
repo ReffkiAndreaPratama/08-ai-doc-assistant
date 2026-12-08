@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Doc AI — chat with a document</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="wrap">
+  <header>
+    <h1>Doc AI</h1>
+    <p class="sub">Ask questions about <strong id="doc-name">…</strong> · <span id="doc-meta">loading…</span></p>
+  </header>
+
+  <section id="chat" class="chat">
+    <div class="msg bot">Hi! Ask me anything about this document — or hit Summarize for the highlights.</div>
+  </section>
+
+  <form id="ask-form">
+    <input id="question" type="text" placeholder="e.g. What is the marketing budget?" autocomplete="off">
+    <button type="submit">Ask</button>
+    <button type="button" id="summarize" class="ghost">Summarize</button>
+  </form>
+  <p class="note">Answers are extracted from the document locally (TF-IDF retrieval).
+  Set <code>OPENAI_API_KEY</code> on the server to switch to grounded LLM answers.</p>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
